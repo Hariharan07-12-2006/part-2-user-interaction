@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>SkyFetch Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌤 SkyFetch Weather Dashboard</h1>
+
+<div class="search-section">
+
+<select id="searchType">
+<option value="city">Search by City</option>
+<option value="zip">Search by ZIP Code</option>
+<option value="coords">Search by Coordinates</option>
+</select>
+
+<input type="text" id="cityInput" placeholder="Enter city name">
+
+<input type="text" id="latInput" placeholder="Latitude" class="coord-input">
+<input type="text" id="lonInput" placeholder="Longitude" class="coord-input">
+
+<select id="unitSelect">
+<option value="metric">°C</option>
+<option value="imperial">°F</option>
+</select>
+
+<button id="searchBtn">Search</button>
+
+</div>
+
+<p id="loading">Loading weather...</p>
+<p id="error"></p>
+
+<div id="currentWeather" class="current-weather"></div>
+
+<h2>5-Day Forecast</h2>
+
+<div id="forecastContainer" class="forecast-container"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
